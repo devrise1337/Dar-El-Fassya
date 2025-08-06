@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dar El Fassya - Épicerie Fine Marocaine</title>
+    <meta name="description" content="Épicerie fine marocaine depuis 2020 - Restaurant, Salon de Thé, Pâtisserie à Agadir">
+    <meta name="theme-color" content="#D4AF37">
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- PWA Icons -->
+    <link rel="icon" type="image/svg+xml" href="public/logo.svg">
+    <link rel="apple-touch-icon" href="public/icon-192.svg">
+    
+    <!-- PWA Meta Tags -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Dar El Fassya">
+    <meta name="mobile-web-app-capable" content="yes">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="public/logo.svg" alt="Dar El Fassya" class="logo">
+                <span class="logo-text">Dar El Fassya</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#accueil" class="nav-link">Accueil</a></li>
+                <li><a href="#notre-histoire" class="nav-link">Notre Histoire</a></li>
+                <li><a href="#collections" class="nav-link">Collections</a></li>
+                <li><a href="#testimonials" class="nav-link">Témoignages</a></li>
+                <li><a href="#location" class="nav-link">Localisation</a></li>
+                <li><a href="#experience" class="nav-link">Expérience</a></li>
+                <li><a href="#faq" class="nav-link">FAQ</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="accueil" class="hero">
+        <div class="hero-video">
+            <video autoplay muted loop playsinline>
+                <source src="jm.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-icon">✦</span>
+                <span class="badge-text">DEPUIS 2020 - GÉRÉ PAR JAMILA AMRANI</span>
+                <span class="badge-icon">✦</span>
+            </div>
+            <h1 class="hero-title">
+                Dar El<br>
+                <span class="title-accent">Fassya</span>
+            </h1>
+            <p class="hero-subtitle">L'Excellence Culinaire Marocaine</p>
+            <p class="hero-description">
+                Une passion transmise de génération en génération. Jamila Amrani vous
+                invite à découvrir l'art de la gastronomie marocaine à travers des créations
+                raffinées qui honorent nos traditions ancestrales tout en sublimant votre
+                table.
+            </p>
+            <div class="hero-buttons">
+                <a href="#collections" class="btn btn-primary">Explorer nos Collections</a>
+                <a href="#notre-histoire" class="btn btn-secondary">Notre Histoire</a>
+                <button id="install-app-btn" class="btn btn-install" style="display: none;">
+                    📱 Installer l'App
+                </button>
+            </div>
+            <div class="scroll-indicator">
+                <span>Découvrez</span>
+                <div class="scroll-arrow">↓</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notre Histoire Section -->
+    <section id="notre-histoire" class="histoire">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-icon">✦</div>
+                <h2 class="section-title">
+                    L'Histoire de <span class="title-accent">Jamila</span>
+                </h2>
+                <p class="section-subtitle">Une femme passionnée qui perpétue l'art culinaire marocain</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2020</div>
+                    <div class="timeline-content">
+                        <h3>La Naissance d'un Rêve</h3>
+                        <p>Jamila Amrani fonde Dar El Fassya avec une mission : faire découvrir aux femmes raffinées l'authenticité de la gastronomie marocaine dans toute sa splendeur.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2022</div>
+                    <div class="timeline-content">
+                        <h3>L'Art de la Sélection</h3>
+                        <p>Développement d'une expertise unique dans la sélection des meilleurs produits artisanaux, créant une expérience culinaire d'exception pour une clientèle exigeante.</p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-year">2025</div>
+                    <div class="timeline-content">
+                        <h3>L'Excellence Reconnue</h3>
+                        <p>Dar El Fassya devient la référence incontournable pour les femmes qui apprécient l'art de recevoir et la gastronomie raffinée.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">🏺</div>
+                    <h3>Raffinement Absolu</h3>
+                    <p>Chaque création reflète l'élégance et la sophistication que méritent les femmes de goût qui apprécient l'excellence.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">🌿</div>
+                    <h3>Héritage Féminin</h3>
+                    <p>Les secrets culinaires transmis par les femmes marocaines, gardiennes de notre patrimoine gastronomique ancestral.</p>
+                </div>
+                
+                <div class="value-card">
+                    <div class="value-icon">⭐</div>
+                    <h3>Art de Recevoir</h3>
+                    <p>Sublimez vos réceptions et impressionnez vos invités avec des saveurs authentiques et raffinées.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collections Section -->
+    <section id="collections" class="collections">
+        <div class="collections-hero">
+            <div class="container">
+                <h2 class="collections-title">
+                    Nos <span class="title-accent">Créations</span>
+                </h2>
+                <p class="collections-subtitle">Découvrez quelques-unes de nos spécialités artisanales</p>
+            </div>
+        </div>
+        
+        <div class="collections-grid">
+            <div class="collection-card">
+                <div class="card-icon">🍰</div>
+                <h3>Pâtisseries Raffinées</h3>
+                <p>Nos créations sucrées qui font la fierté de la pâtisserie marocaine, préparées selon les recettes familiales de Jamila.</p>
+                <ul class="collection-features">
+                    <li>• Chebakia aux amandes et miel</li>
+                    <li>• Makroudh aux dattes fraîches</li>
+                    <li>• Cornes de gazelle artisanales</li>
+                    <li>• Gâteaux aux noix et pistaches</li>
+                </ul>
+            </div>
+            
+            <div class="collection-card">
+                <div class="card-icon">🍽️</div>
+                <h3>Plats Authentiques</h3>
+                <p>Les grands classiques de la cuisine marocaine, mijotés avec amour selon les traditions familiales ancestrales.</p>
+                <ul class="collection-features">
+                    <li>• Tajine d'agneau aux pruneaux</li>
+                    <li>• Couscous royal aux légumes</li>
+                    <li>• Pastilla au pigeon et amandes</li>
+                    <li>• Rfissa aux vermicelles</li>
+                </ul>
+            </div>
+            
+            <div class="collection-card">
+                <div class="card-icon">🍵</div>
+                <h3>Thés & Délices</h3>
+                <p>L'art du thé marocain et ses accompagnements, pour des moments de convivialité et de détente.</p>
+                <ul class="collection-features">
+                    <li>• Thé à la menthe fraîche</li>
+                    <li>• Mélanges d'infusions au jasmin</li>
+                    <li>• Msemen feuilletés au beurre</li>
+                    <li>• Miel d'oranger et baghrir</li>
+                </ul>
+            </div>
+            
+            <div class="collection-card">
+                <div class="card-icon">🛍️</div>
+                <h3>Huiles Précieuses</h3>
+                <p>Huiles d'olive vierges et huiles aromatisées d'exception pour sublimer vos plats.</p>
+                <ul class="collection-features">
+                    <li>• Huile d'argan beldi authentique</li>
+                    <li>• Huile d'olive extra vierge</li>
+                    <li>• Huiles infusées aux herbes</li>
+                    <li>• Mélanges d'épices et harissa</li>
+                </ul>
+            </div>
+            
+            <div class="collection-card">
+                <div class="card-icon">🍯</div>
+                <h3>Les Authentiques</h3>
+                <p>Les richesses authentiques du terroir marocain, sélectionnées avec soin chez nos artisans-producteurs.</p>
+                <ul class="collection-features">
+                    <li>• Miel pur de montagne</li>
+                    <li>• Amlou beldi traditionnel</li>
+                    <li>• Khliâ artisanal</li>
+                    <li>• Confitures au chaudron</li>
+                </ul>
+            </div>
+            
+            <div class="collection-card">
+                <div class="card-icon">🥜</div>
+                <h3>Petits Salés Gourmands</h3>
+                <p>Petites inventions gourmandes qui s'apprivoisent aux bouts des doigts pour des saveurs épicées et grillées.</p>
+                <ul class="collection-features">
+                    <li>• Amandes grillées aux épices</li>
+                    <li>• Olives marinées maison</li>
+                    <li>• Mélanges apéritifs</li>
+                    <li>• Fruits secs premium</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="collections-cta">
+            <div class="cta-content">
+                <h3>🛒 Commandez en Ligne</h3>
+                <p>Accédez à toute notre gamme de produits et commandez directement depuis chez vous</p>
+                <div class="cta-buttons">
+                    <a href="https://linktr.ee/darelfassya" class="btn btn-primary" target="_blank">
+                        📱 Commander Maintenant
+                    </a>
+                    <a href="#contact" class="btn btn-outline">
+                        📞 Nous Contacter
+                    </a>
+                </div>
+                <div class="cta-features">
+                    <span class="feature-badge">🚚 Livraison Rapide</span>
+                    <span class="feature-badge">💳 Paiement Sécurisé</span>
+                    <span class="feature-badge">📞 Support Client</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="230">0</div>
+                    <div class="stat-label">Avis Clients Positifs</div>
+                    <div class="stat-icon">⭐</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number" data-target="5">0</div>
+                    <div class="stat-label">Années d'Excellence</div>
+                    <div class="stat-icon">🏆</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Spécialités Maison</div>
+                    <div class="stat-icon">🍽️</div>
+                </div>
+                
+                <div class="stat-item">
+                    <div class="stat-number" data-target="1000">0</div>
+                    <div class="stat-label">Clients Satisfaits</div>
+                    <div class="stat-icon">👥</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-icon">💬</div>
+                <h2 class="section-title">
+                    Témoignages <span class="title-accent">Clients</span>
+                </h2>
+                <p class="section-subtitle">Ce que disent nos clients fidèles</p>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                        <span class="rating-text">5/5</span>
+                    </div>
+                    <p class="testimonial-text">"Nous avons passé un excellent moment dans ce restaurant-traiteur. Les plats étaient succulents, très bien présentés et pleins de saveurs. Une expérience culinaire exceptionnelle !"</p>
+                    <div class="testimonial-author">
+                        <strong>Client Google</strong>
+                        <span class="testimonial-date">Il y a 10 mois</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                        <span class="rating-text">5/5</span>
+                    </div>
+                    <p class="testimonial-text">"Superbe expérience pour le brunch du dimanche ! Tout était délicieux, l'ambiance très sympa, et surtout le personnel vraiment adorable, attentif et aux petits soins."</p>
+                    <div class="testimonial-author">
+                        <strong>Client Fidèle</strong>
+                        <span class="testimonial-date">Il y a 2 semaines</span>
+                    </div>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                        <span class="rating-text">5/5</span>
+                    </div>
+                    <p class="testimonial-text">"Dar Fassya offre une expérience culinaire exceptionnelle avec des saveurs marocaines authentiques et un service impeccable. L'ambiance et le souci du détail sont remarquables."</p>
+                    <div class="testimonial-author">
+                        <strong>Avis Google</strong>
+                        <span class="testimonial-date">Il y a 10 mois</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonials-cta">
+                <p class="testimonials-note">Plus de 230 avis positifs sur Google Maps</p>
+                <a href="https://www.google.com/maps/place/dar+el+fassia+agadir/" class="btn btn-outline" target="_blank">📍 Voir tous les avis</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-icon">📍</div>
+                <h2 class="section-title">
+                    Notre <span class="title-accent">Localisation</span>
+                </h2>
+                <p class="section-subtitle">Venez nous rendre visite à Agadir</p>
+            </div>
+            
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="location-card">
+                        <h3>🏪 Restaurant & Traiteur</h3>
+                        <p><strong>Adresse :</strong> Agadir, Maroc</p>
+                        <p><strong>Horaires :</strong></p>
+                        <ul class="hours-list">
+                            <li>Lundi - Dimanche : 09:00 - 23:30</li>
+                            <li>Service continu</li>
+                        </ul>
+                        <p><strong>Spécialités :</strong> Harira, Salade Marocaine, Plats traditionnels</p>
+                    </div>
+                    
+                    <div class="location-features">
+                        <div class="feature-item">
+                            <span class="feature-icon">🍽️</span>
+                            <span>Restaurant sur place</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🥡</span>
+                            <span>Service traiteur</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">🚗</span>
+                            <span>Parking disponible</span>
+                        </div>
+                        <div class="feature-item">
+                            <span class="feature-icon">📱</span>
+                            <span>Commande en ligne</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-actions">
+                    <a href="https://www.google.com/maps/place/dar+el+fassia+agadir/" class="btn btn-primary" target="_blank">
+                        🗺️ Voir sur Google Maps
+                    </a>
+                    <a href="https://linktr.ee/darelfassya" class="btn btn-secondary" target="_blank">
+                        📱 Commander en ligne
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-icon">✦</div>
+                <h2 class="section-title">
+                    Une <span class="title-accent">Expérience</span> Complète
+                </h2>
+                <p class="section-subtitle">Nos services pour sublimer vos moments</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🍽️</div>
+                    <h3>Restaurant</h3>
+                    <p>Savourez nos plats dans un cadre authentique et chaleureux</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🍵</div>
+                    <h3>Salon de Thé</h3>
+                    <p>Détendez-vous autour d'un thé à la menthe et de nos pâtisseries</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🧁</div>
+                    <h3>Pâtisserie</h3>
+                    <p>Commandez nos créations sucrées pour vos occasions spéciales</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🛒</div>
+                    <h3>Épicerie Fine</h3>
+                    <p>Emportez chez vous nos produits d'exception</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">🎉</div>
+                    <h3>Events Planner</h3>
+                    <p>Organisez vos événements avec notre expertise culinaire</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informations de Contact</h3>
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <strong>Adresse</strong>
+                            <p>Res Islane à côté de la SGMB<br>Hay Mohammadi, Agadir</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <strong>Téléphone</strong>
+                            <p>0808651986 / 0615555425</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <span class="contact-icon">💬</span>
+                        <div>
+                            <strong>WhatsApp</strong>
+                            <p>0615555425</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <span class="contact-icon">🔗</span>
+                        <div>
+                            <strong>Commande en Ligne</strong>
+                            <p><a href="https://linktr.ee/Darelfassya" target="_blank">🛒 Commander Maintenant</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-features">
+                        <div class="feature-highlight">
+                            <span class="feature-icon">⚡</span>
+                            <span>Réponse rapide garantie</span>
+                        </div>
+                        <div class="feature-highlight">
+                            <span class="feature-icon">🚚</span>
+                            <span>Livraison dans tout le Maroc</span>
+                        </div>
+                        <div class="feature-highlight">
+                            <span class="feature-icon">💳</span>
+                            <span>Paiement sécurisé</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <h3>Envoyez-nous un message</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Votre nom" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Votre email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Votre message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Questions Fréquentes</h2>
+                <p>Tout ce que vous devez savoir sur Dar El Fassya</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>🍽️ Quels sont vos horaires d'ouverture ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Nous sommes ouverts du lundi au dimanche de 9h00 à 22h00. Notre service de livraison est disponible de 10h00 à 21h30. Pour les commandes spéciales et événements, nous acceptons les réservations 24h à l'avance.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>🚚 Livrez-vous dans toute la région ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui, nous livrons dans tout Agadir et les environs. Les frais de livraison varient selon la distance. Livraison gratuite pour les commandes supérieures à 200 DH dans un rayon de 5km.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>💳 Quels moyens de paiement acceptez-vous ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Nous acceptons les paiements en espèces, par carte bancaire, virement bancaire, et paiement mobile. Pour les commandes en ligne, le paiement se fait via notre plateforme sécurisée.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>🎂 Proposez-vous des gâteaux personnalisés ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolument ! Nous créons des pâtisseries sur mesure pour vos événements spéciaux. Contactez-nous au moins 48h à l'avance pour discuter de vos besoins et obtenir un devis personnalisé.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>🌿 Avez-vous des options végétariennes/véganes ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui, nous proposons une sélection de plats végétariens et véganes authentiques. Nos thés, miels, et nombreuses pâtisseries conviennent également aux régimes spéciaux. N'hésitez pas à nous consulter.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>📞 Comment passer une commande ?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Vous pouvez commander via notre Linktree, par téléphone au 0808651986, par WhatsApp, ou directement en boutique. Notre équipe est disponible pour vous conseiller et prendre votre commande.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="faq-cta">
+                <p>Une autre question ? Contactez-nous directement !</p>
+                <a href="#contact" class="btn btn-primary">Nous Contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="public/logo.svg" alt="Dar El Fassya Logo">
+                        <h3>Dar El Fassya</h3>
+                    </div>
+                    <p>Épicerie fine marocaine depuis 2020</p>
+                    <div class="social-links">
+                        <a href="https://linktr.ee/darelfassya" target="_blank" class="social-link">
+                            🔗 Nos Liens
+                        </a>
+                        <a href="tel:0808651986" class="social-link">
+                            📞 Appeler
+                        </a>
+                        <a href="https://wa.me/212615555425" target="_blank" class="social-link">
+                            💬 WhatsApp
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#notre-histoire">Notre Histoire</a></li>
+                        <li><a href="#collections">Collections</a></li>
+                        <li><a href="#testimonials">Témoignages</a></li>
+                    <li><a href="#location">Localisation</a></li>
+                    <li><a href="#experience">Expérience</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Nos Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#collections">🍰 Pâtisseries Raffinées</a></li>
+                        <li><a href="#collections">🍽️ Plats Authentiques</a></li>
+                        <li><a href="#collections">🍵 Thés & Délices</a></li>
+                        <li><a href="#collections">🍯 Produits Authentiques</a></li>
+                        <li><a href="https://linktr.ee/darelfassya" target="_blank">🛒 Commander en Ligne</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Restez informé de nos nouveautés et offres spéciales</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Votre email" class="newsletter-input">
+                        <button type="button" class="newsletter-btn">S'abonner</button>
+                    </div>
+                    <div class="footer-badges">
+                        <span class="badge">⭐ 230+ Avis Positifs</span>
+                        <span class="badge">🏆 5 Ans d'Excellence</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 Dar El Fassya. Tous droits réservés.</p>
+                    <div class="footer-legal">
+                        <a href="#">Mentions Légales</a>
+                        <a href="#">Politique de Confidentialité</a>
+                        <a href="#">CGV</a>
+                    </div>
+                </div>
+                <div class="footer-credit">
+                    <p>✨ Site web premium développé avec passion pour Dar El Fassya ✨</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
